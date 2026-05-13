@@ -1,5 +1,6 @@
 {
-  "image": "mcr.microsoft.com/devcontainers/universal:2",
+  "name": "Python 3",
+  "image": "mcr.microsoft.com/devcontainers/python:3.13",
   "hostRequirements": {
     "cpus": 4
   },
@@ -12,9 +13,26 @@
     },
     "vscode": {
       "extensions": [
-        "ms-toolsai.jupyter",
-        "ms-python.python"
-      ]
+        "GitHub.copilot",
+        "ms-python.python",
+        "ms-python.debugpy",
+        "ms-vscode.live-server",
+        "mechatroner.rainbow-csv"
+      ],
+      "settings": {
+        "livePreview.openPreviewTarget": "External Browser",
+        "chat.implicitContext.suggestedContext": false,
+        "github.copilot.chat.codeGeneration.useInstructionFiles": true,
+        "chat.promptFilesLocations": {
+          ".github/prompts": true
+        },
+        "chat.instructionsFilesLocations": {
+          ".github/instructions": true
+        },
+        "chat.modeFilesLocations": {
+          ".github/chatmodes": true
+        }
+      }
     }
   }
 }
